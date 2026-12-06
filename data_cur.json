@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "quarter": "FY27Q3",
-  "update_time": "2026-12-06 13:05",
+  "update_time": "2026-12-06 13:26",
   "source_file": "数据罗盘（拍档系统）",
   "kpi": {
     "month_val": 12190765.77,
@@ -5820,10 +5820,10 @@
   },
   "awb": {
     "title": "AWB 季度奖励与业绩榜",
-    "note": "源：桌面「AWB盘点.xlsx」· 季度奖励（季度激励）+ 个人业绩（按月工作表） · 表更新 2026-11-25 20:25 · 业绩表 11月个人业绩榜",
-    "update": "2026-11-28",
+    "note": "源：桌面「AWB盘点.xlsx」· 季度奖励（季度激励）+ 个人业绩（按月工作表） · 表更新 2026-11-28 21:28 · 业绩表 11月个人业绩榜",
+    "update": "2026-12-06",
     "source": "AWB盘点.xlsx",
-    "source_mtime": "2026-11-25 20:25",
+    "source_mtime": "2026-11-28 21:28",
     "awards": [
       {
         "label": "季度首单",
@@ -5866,6 +5866,12 @@
       "note": "未找到 12 月个人业绩榜，暂显示 11月个人业绩榜",
       "rows": [
         {
+          "name": "夏锐",
+          "total": 20000.0,
+          "off_roster": false,
+          "rank": 1
+        },
+        {
           "name": "漆螯童",
           "total": 20000.0,
           "off_roster": false,
@@ -5875,51 +5881,50 @@
           "name": "王子豪",
           "total": 4000.0,
           "off_roster": false,
-          "rank": 2
+          "rank": 3
         },
         {
           "name": "张伟志",
           "total": 2000.0,
           "off_roster": false,
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "李彬",
           "total": 2000.0,
           "off_roster": false,
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "李怡萍",
           "total": 2000.0,
           "off_roster": false,
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "李金城",
           "total": 2000.0,
           "off_roster": false,
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "谢承杰",
           "total": 2000.0,
           "off_roster": false,
-          "rank": 3
+          "rank": 4
         },
         {
           "name": "高国权",
           "total": 2000.0,
           "off_roster": false,
-          "rank": 3
+          "rank": 4
         }
       ],
-      "count": 8,
-      "total": 36000.0,
+      "count": 9,
+      "total": 56000.0,
       "roster": 21,
       "no_perf": [
         "何尧玲",
-        "夏锐",
         "汤子豪",
         "牛群",
         "王凡",
@@ -5932,7 +5937,7 @@
         "郭龙耀",
         "陈建国"
       ],
-      "no_perf_count": 13
+      "no_perf_count": 12
     }
   },
   "month_no": "12",
