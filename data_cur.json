@@ -1,61 +1,61 @@
 {
   "month": "2026-12",
   "quarter": "FY27Q3",
-  "update_time": "2026-12-06 13:26",
+  "update_time": "2026-12-07 14:30",
   "source_file": "数据罗盘（拍档系统）",
   "kpi": {
-    "month_val": 12190765.77,
+    "month_val": 14352668.05,
     "month_target": 87860533.84270301,
-    "month_pct": 13.88,
-    "quarter_val": 151441659.36,
+    "month_pct": 16.34,
+    "quarter_val": 153597255.15,
     "quarter_target": 230940791.0,
-    "quarter_pct": 65.58,
-    "month_gap": -75669768.0,
-    "quarter_gap": -79499132.0,
-    "month_val_acp": 2744537.99,
-    "active_clients": 656.0,
+    "quarter_pct": 66.51,
+    "month_gap": -73507866.0,
+    "quarter_gap": -77343536.0,
+    "month_val_acp": 2899184.82,
+    "active_clients": 657.0,
     "active_clients_yoy": 875.0,
     "hit_products": 114204.0,
     "hit_target": 144921.0,
     "hit_pct": 78.8,
     "caliber_note": "公司行=信保实收（数据罗盘首页 GMV实收卡）+ 目标（首页绩效目标卡）；个人行=信保实收（业务目标▸信保▸拍档销售）÷ 个人目标（激励▸激励进展▸FY27-12月激励进展▸小二激励）",
     "acp_month_target": 14595413.96,
-    "quarter_val_acp": 26279827.4,
+    "quarter_val_acp": 26434474.23,
     "quarter_acp_target": 40574060.03,
-    "acp_month_pct": 18.8,
-    "acp_quarter_pct": 64.8,
+    "acp_month_pct": 19.9,
+    "acp_quarter_pct": 65.2,
     "acp_caliber": "激励▸业务目标▸ACP▸拍档▸总实收（2026-12）",
     "hit_p4p_products": 30144.0,
     "hit_p4p_pct": 26.4
   },
   "acp": {
-    "month_val": 2275120.0,
+    "month_val": 2359985.69,
     "month_target": null,
     "month_pct": null,
-    "quarter_val": 22093777.58,
+    "quarter_val": 22178643.27,
     "quarter_target": 40574060.03,
-    "quarter_pct": 54.45,
-    "month_gap": 2275120.0,
-    "quarter_gap": -18480282.0
+    "quarter_pct": 54.66,
+    "month_gap": 2359986.0,
+    "quarter_gap": -18395417.0
   },
   "persons": [
     {
       "name": "李彬",
       "role": "销售",
-      "month_val": 2893464.594412001,
+      "month_val": 3125024.0344120003,
       "month_target": 21989302.0,
-      "month_pct": 13.16,
-      "month_gap": -19095837.0,
-      "quarter_val": 42734401.968916275,
+      "month_pct": 14.21,
+      "month_gap": -18864278.0,
+      "quarter_val": 42965961.40891627,
       "quarter_target": 56972217.0,
-      "quarter_pct": 75.01,
+      "quarter_pct": 75.42,
       "incentive_target": 21989302.0,
-      "incentive_gap": -19095837.0,
+      "incentive_gap": -18864278.0,
       "incentive_ok": false,
       "active_clients": 57.0,
       "active_clients_yoy": 59.0,
       "hit_products": 7161.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 56972217.0,
       "hit_target": 6060.0,
       "hit_pct": 118.2
@@ -63,83 +63,83 @@
     {
       "name": "陈建国",
       "role": "销售",
-      "month_val": 1717311.8800000001,
+      "month_val": 1892857.0300000003,
       "month_target": 8836507.0,
-      "month_pct": 19.43,
-      "month_gap": -7119195.0,
-      "quarter_val": 18299153.4439266,
+      "month_pct": 21.42,
+      "month_gap": -6943650.0,
+      "quarter_val": 18474698.5939266,
       "quarter_target": 23690088.0,
-      "quarter_pct": 77.24,
+      "quarter_pct": 77.98,
       "incentive_target": 8836507.0,
-      "incentive_gap": -7119195.0,
+      "incentive_gap": -6943650.0,
       "incentive_ok": false,
       "active_clients": 71.0,
       "active_clients_yoy": 80.0,
       "hit_products": 8871.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 23690088.0,
       "hit_target": 10625.0,
       "hit_pct": 83.5
     },
     {
-      "name": "王凡",
-      "role": "销售",
-      "month_val": 1476817.8230048006,
-      "month_target": 11139712.0,
-      "month_pct": 13.26,
-      "month_gap": -9662894.0,
-      "quarter_val": 16349126.781356247,
-      "quarter_target": 27838831.0,
-      "quarter_pct": 58.73,
-      "incentive_target": 11139712.0,
-      "incentive_gap": -9662894.0,
-      "incentive_ok": false,
-      "active_clients": 44.0,
-      "active_clients_yoy": 50.0,
-      "hit_products": 8023.0,
-      "time_pct": 16.0,
-      "incentive_quarter_target": 27838831.0,
-      "hit_target": 8578.0,
-      "hit_pct": 93.5
-    },
-    {
       "name": "蒋汶桃",
       "role": "销售",
-      "month_val": 1448749.15,
+      "month_val": 2066889.3999999994,
       "month_target": 8968945.0,
-      "month_pct": 16.15,
-      "month_gap": -7520196.0,
-      "quarter_val": 15768182.226808997,
+      "month_pct": 23.04,
+      "month_gap": -6902056.0,
+      "quarter_val": 16384687.476809002,
       "quarter_target": 23341393.0,
-      "quarter_pct": 67.55,
+      "quarter_pct": 70.2,
       "incentive_target": 8968945.0,
-      "incentive_gap": -7520196.0,
+      "incentive_gap": -6902056.0,
       "incentive_ok": false,
       "active_clients": 42.0,
       "active_clients_yoy": 56.0,
       "hit_products": 8154.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 23341393.0,
       "hit_target": 9372.0,
       "hit_pct": 87.0
     },
     {
+      "name": "王凡",
+      "role": "销售",
+      "month_val": 1499152.0430047999,
+      "month_target": 11139712.0,
+      "month_pct": 13.46,
+      "month_gap": -9640560.0,
+      "quarter_val": 16371461.001356246,
+      "quarter_target": 27838831.0,
+      "quarter_pct": 58.81,
+      "incentive_target": 11139712.0,
+      "incentive_gap": -9640560.0,
+      "incentive_ok": false,
+      "active_clients": 44.0,
+      "active_clients_yoy": 50.0,
+      "hit_products": 8023.0,
+      "time_pct": 19.0,
+      "incentive_quarter_target": 27838831.0,
+      "hit_target": 8578.0,
+      "hit_pct": 93.5
+    },
+    {
       "name": "汤子豪",
       "role": "销售",
-      "month_val": 1296616.5956000001,
+      "month_val": 1307399.2856000003,
       "month_target": 5917190.0,
-      "month_pct": 21.91,
-      "month_gap": -4620573.0,
-      "quarter_val": 10162817.59714036,
+      "month_pct": 22.09,
+      "month_gap": -4609791.0,
+      "quarter_val": 10173600.287140358,
       "quarter_target": 15087256.0,
-      "quarter_pct": 67.36,
+      "quarter_pct": 67.43,
       "incentive_target": 5917190.0,
-      "incentive_gap": -4620573.0,
+      "incentive_gap": -4609791.0,
       "incentive_ok": false,
       "active_clients": 52.0,
       "active_clients_yoy": 52.0,
       "hit_products": 4735.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 15087256.0,
       "hit_target": 6975.0,
       "hit_pct": 67.9
@@ -147,20 +147,20 @@
     {
       "name": "王子豪",
       "role": "销售",
-      "month_val": 499828.58999999997,
+      "month_val": 565986.69,
       "month_target": 5190562.0,
-      "month_pct": 9.63,
-      "month_gap": -4690733.0,
-      "quarter_val": 9723262.536244448,
+      "month_pct": 10.9,
+      "month_gap": -4624575.0,
+      "quarter_val": 9789420.636244452,
       "quarter_target": 13632352.0,
-      "quarter_pct": 71.32,
+      "quarter_pct": 71.81,
       "incentive_target": 5190562.0,
-      "incentive_gap": -4690733.0,
+      "incentive_gap": -4624575.0,
       "incentive_ok": false,
-      "active_clients": 59.0,
+      "active_clients": 60.0,
       "active_clients_yoy": 82.0,
       "hit_products": 11655.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 13632352.0,
       "hit_target": 13811.0,
       "hit_pct": 84.4
@@ -168,20 +168,20 @@
     {
       "name": "夏锐",
       "role": "销售",
-      "month_val": 708717.5020399997,
+      "month_val": 793809.40204,
       "month_target": 4191239.0,
-      "month_pct": 16.91,
-      "month_gap": -3482521.0,
-      "quarter_val": 9271080.012159,
+      "month_pct": 18.94,
+      "month_gap": -3397430.0,
+      "quarter_val": 9356171.912158998,
       "quarter_target": 11209584.0,
-      "quarter_pct": 82.71,
+      "quarter_pct": 83.47,
       "incentive_target": 4191239.0,
-      "incentive_gap": -3482521.0,
+      "incentive_gap": -3397430.0,
       "incentive_ok": false,
       "active_clients": 61.0,
       "active_clients_yoy": 81.0,
       "hit_products": 9257.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 11209584.0,
       "hit_target": 13108.0,
       "hit_pct": 70.6
@@ -189,20 +189,20 @@
     {
       "name": "漆螯童",
       "role": "销售",
-      "month_val": 783368.4699999999,
+      "month_val": 974923.5,
       "month_target": 5373346.0,
-      "month_pct": 14.58,
-      "month_gap": -4589978.0,
-      "quarter_val": 8179807.769569997,
+      "month_pct": 18.14,
+      "month_gap": -4398422.0,
+      "quarter_val": 8371362.79957,
       "quarter_target": 14179323.0,
-      "quarter_pct": 57.69,
+      "quarter_pct": 59.04,
       "incentive_target": 5373346.0,
-      "incentive_gap": -4589978.0,
+      "incentive_gap": -4398422.0,
       "incentive_ok": false,
       "active_clients": 65.0,
       "active_clients_yoy": 79.0,
       "hit_products": 8886.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 14179323.0,
       "hit_target": 9989.0,
       "hit_pct": 89.0
@@ -210,20 +210,20 @@
     {
       "name": "谢承杰",
       "role": "销售",
-      "month_val": 338427.94,
+      "month_val": 345090.69,
       "month_target": 1986995.0,
-      "month_pct": 17.03,
-      "month_gap": -1648567.0,
-      "quarter_val": 3355851.86,
+      "month_pct": 17.37,
+      "month_gap": -1641904.0,
+      "quarter_val": 3362514.6099999994,
       "quarter_target": 5322662.0,
-      "quarter_pct": 63.05,
+      "quarter_pct": 63.17,
       "incentive_target": 1986995.0,
-      "incentive_gap": -1648567.0,
+      "incentive_gap": -1641904.0,
       "incentive_ok": false,
       "active_clients": 35.0,
       "active_clients_yoy": 49.0,
       "hit_products": 5065.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 5322662.0,
       "hit_target": 6321.0,
       "hit_pct": 80.1
@@ -231,20 +231,20 @@
     {
       "name": "高国权",
       "role": "销售",
-      "month_val": 165498.68,
+      "month_val": 185842.78,
       "month_target": 1627254.0,
-      "month_pct": 10.17,
-      "month_gap": -1461755.0,
-      "quarter_val": 2790325.100000001,
+      "month_pct": 11.42,
+      "month_gap": -1441411.0,
+      "quarter_val": 2810669.1999999997,
       "quarter_target": 4523966.0,
-      "quarter_pct": 61.68,
+      "quarter_pct": 62.13,
       "incentive_target": 1627254.0,
-      "incentive_gap": -1461755.0,
+      "incentive_gap": -1441411.0,
       "incentive_ok": false,
       "active_clients": 31.0,
       "active_clients_yoy": 41.0,
       "hit_products": 5425.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 4523966.0,
       "hit_target": 5277.0,
       "hit_pct": 102.8
@@ -252,20 +252,20 @@
     {
       "name": "李怡萍",
       "role": "销售",
-      "month_val": 213696.93999999994,
+      "month_val": 240647.61000000004,
       "month_target": 1247450.0,
-      "month_pct": 17.13,
-      "month_gap": -1033753.0,
-      "quarter_val": 2507886.8231377597,
+      "month_pct": 19.29,
+      "month_gap": -1006802.0,
+      "quarter_val": 2534837.4931377596,
       "quarter_target": 3403196.0,
-      "quarter_pct": 73.69,
+      "quarter_pct": 74.48,
       "incentive_target": 1247450.0,
-      "incentive_gap": -1033753.0,
+      "incentive_gap": -1006802.0,
       "incentive_ok": false,
       "active_clients": 31.0,
       "active_clients_yoy": 35.0,
       "hit_products": 5914.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 3403196.0,
       "hit_target": 6993.0,
       "hit_pct": 84.6
@@ -273,20 +273,20 @@
     {
       "name": "邓晓东",
       "role": "销售",
-      "month_val": 121256.81000000001,
+      "month_val": 143546.27000000002,
       "month_target": 1059079.0,
-      "month_pct": 11.45,
-      "month_gap": -937822.0,
-      "quarter_val": 1950298.0100000002,
+      "month_pct": 13.55,
+      "month_gap": -915533.0,
+      "quarter_val": 1972587.4700000002,
       "quarter_target": 3608969.0,
-      "quarter_pct": 54.04,
+      "quarter_pct": 54.66,
       "incentive_target": 1059079.0,
-      "incentive_gap": -937822.0,
+      "incentive_gap": -915533.0,
       "incentive_ok": false,
       "active_clients": 26.0,
       "active_clients_yoy": 26.0,
       "hit_products": 5636.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 3608969.0,
       "hit_target": 7306.0,
       "hit_pct": 77.1
@@ -294,20 +294,20 @@
     {
       "name": "张伟志",
       "role": "销售",
-      "month_val": 142009.99000000002,
+      "month_val": 146989.38000000003,
       "month_target": 1207767.0,
-      "month_pct": 11.76,
-      "month_gap": -1065757.0,
-      "quarter_val": 1686353.5901462804,
+      "month_pct": 12.17,
+      "month_gap": -1060778.0,
+      "quarter_val": 1691332.9801462798,
       "quarter_target": 3148707.0,
-      "quarter_pct": 53.56,
+      "quarter_pct": 53.72,
       "incentive_target": 1207767.0,
-      "incentive_gap": -1065757.0,
+      "incentive_gap": -1060778.0,
       "incentive_ok": false,
       "active_clients": 17.0,
       "active_clients_yoy": 29.0,
       "hit_products": 4721.0,
-      "time_pct": 19.4,
+      "time_pct": 22.6,
       "incentive_quarter_target": 3148707.0,
       "hit_target": 4677.0,
       "hit_pct": 100.9
@@ -315,20 +315,20 @@
     {
       "name": "李金城",
       "role": "销售",
-      "month_val": 124279.55999999998,
+      "month_val": 139916.76999999996,
       "month_target": 746415.0,
-      "month_pct": 16.65,
-      "month_gap": -622135.0,
-      "quarter_val": 1563865.9051967598,
+      "month_pct": 18.75,
+      "month_gap": -606498.0,
+      "quarter_val": 1579503.1151967603,
       "quarter_target": 1619534.0,
-      "quarter_pct": 96.56,
+      "quarter_pct": 97.53,
       "incentive_target": 746415.0,
-      "incentive_gap": -622135.0,
+      "incentive_gap": -606498.0,
       "incentive_ok": false,
       "active_clients": 16.0,
       "active_clients_yoy": 19.0,
       "hit_products": 2609.0,
-      "time_pct": 19.4,
+      "time_pct": 22.6,
       "incentive_quarter_target": 1619534.0,
       "hit_target": 2059.0,
       "hit_pct": 126.7
@@ -336,20 +336,20 @@
     {
       "name": "何尧玲",
       "role": "销售",
-      "month_val": 117966.12999999999,
+      "month_val": 139530.35,
       "month_target": 705421.0,
-      "month_pct": 16.72,
-      "month_gap": -587455.0,
-      "quarter_val": 1557550.7400000005,
+      "month_pct": 19.78,
+      "month_gap": -565891.0,
+      "quarter_val": 1579114.9600000002,
       "quarter_target": 1940632.0,
-      "quarter_pct": 80.26,
+      "quarter_pct": 81.37,
       "incentive_target": 705421.0,
-      "incentive_gap": -587455.0,
+      "incentive_gap": -565891.0,
       "incentive_ok": false,
       "active_clients": 15.0,
       "active_clients_yoy": 14.0,
       "hit_products": 3124.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 1940632.0,
       "hit_target": 4141.0,
       "hit_pct": 75.4
@@ -357,20 +357,20 @@
     {
       "name": "程碧瑶",
       "role": "销售",
-      "month_val": 51411.880000000005,
+      "month_val": 57836.42,
       "month_target": 741645.0,
-      "month_pct": 6.93,
-      "month_gap": -690233.0,
-      "quarter_val": 553046.4100000001,
+      "month_pct": 7.8,
+      "month_gap": -683809.0,
+      "quarter_val": 559470.95,
       "quarter_target": 2964296.0,
-      "quarter_pct": 18.66,
+      "quarter_pct": 18.87,
       "incentive_target": 741645.0,
-      "incentive_gap": -690233.0,
+      "incentive_gap": -683809.0,
       "incentive_ok": false,
       "active_clients": 3.0,
       "active_clients_yoy": 14.0,
       "hit_products": 2449.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 2964296.0,
       "hit_target": 4408.0,
       "hit_pct": 55.6
@@ -378,20 +378,20 @@
     {
       "name": "王金国",
       "role": "销售",
-      "month_val": 48733.79,
+      "month_val": 58396.58,
       "month_target": 389716.0,
-      "month_pct": 12.5,
-      "month_gap": -340982.0,
-      "quarter_val": 538520.99,
+      "month_pct": 14.98,
+      "month_gap": -331319.0,
+      "quarter_val": 548183.7799999999,
       "quarter_target": 1059329.0,
-      "quarter_pct": 50.84,
+      "quarter_pct": 51.75,
       "incentive_target": 389716.0,
-      "incentive_gap": -340982.0,
+      "incentive_gap": -331319.0,
       "incentive_ok": false,
       "active_clients": 3.0,
       "active_clients_yoy": 9.0,
       "hit_products": 1883.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 1059329.0,
       "hit_target": 3483.0,
       "hit_pct": 54.1
@@ -399,20 +399,20 @@
     {
       "name": "舒媛丹",
       "role": "销售",
-      "month_val": 24692.33,
+      "month_val": 28620.88,
       "month_target": 533651.0,
-      "month_pct": 4.63,
-      "month_gap": -508959.0,
-      "quarter_val": 425506.59,
+      "month_pct": 5.36,
+      "month_gap": -505030.0,
+      "quarter_val": 429435.1400000001,
       "quarter_target": 1481111.0,
-      "quarter_pct": 28.73,
+      "quarter_pct": 28.99,
       "incentive_target": 533651.0,
-      "incentive_gap": -508959.0,
+      "incentive_gap": -505030.0,
       "incentive_ok": false,
       "active_clients": 3.0,
       "active_clients_yoy": 10.0,
       "hit_products": 1487.0,
-      "time_pct": 19.4,
+      "time_pct": 22.6,
       "incentive_quarter_target": 1481111.0,
       "hit_target": 2726.0,
       "hit_pct": 54.5
@@ -420,20 +420,20 @@
     {
       "name": "罗金填",
       "role": "销售",
-      "month_val": 24448.109999999997,
+      "month_val": 26907.820000000003,
       "month_target": 440102.0,
-      "month_pct": 5.56,
-      "month_gap": -415654.0,
-      "quarter_val": 355430.98999999993,
+      "month_pct": 6.11,
+      "month_gap": -413194.0,
+      "quarter_val": 357890.7,
       "quarter_target": 1589487.0,
-      "quarter_pct": 22.36,
+      "quarter_pct": 22.52,
       "incentive_target": 440102.0,
-      "incentive_gap": -415654.0,
+      "incentive_gap": -413194.0,
       "incentive_ok": false,
       "active_clients": 0.0,
       "active_clients_yoy": 7.0,
       "hit_products": 836.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 1589487.0,
       "hit_target": 2652.0,
       "hit_pct": 31.5
@@ -441,20 +441,20 @@
     {
       "name": "牛群",
       "role": "销售",
-      "month_val": 16455.52,
+      "month_val": 21587.4,
       "month_target": 422801.0,
-      "month_pct": 3.89,
-      "month_gap": -406345.0,
-      "quarter_val": 295983.08893632004,
+      "month_pct": 5.11,
+      "month_gap": -401214.0,
+      "quarter_val": 301114.96893632,
       "quarter_target": 1477314.0,
-      "quarter_pct": 20.04,
+      "quarter_pct": 20.38,
       "incentive_target": 422801.0,
-      "incentive_gap": -406345.0,
+      "incentive_gap": -401214.0,
       "incentive_ok": false,
       "active_clients": 1.0,
       "active_clients_yoy": 3.0,
       "hit_products": 1356.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 1477314.0,
       "hit_target": 2492.0,
       "hit_pct": 54.4
@@ -462,20 +462,20 @@
     {
       "name": "郭龙耀",
       "role": "销售",
-      "month_val": 11397.039999999999,
+      "month_val": 12041.480000000001,
       "month_target": 306414.0,
-      "month_pct": 3.72,
-      "month_gap": -295017.0,
-      "quarter_val": 257110.77000000002,
+      "month_pct": 3.93,
+      "month_gap": -294373.0,
+      "quarter_val": 257755.21,
       "quarter_target": 1063338.0,
-      "quarter_pct": 24.18,
+      "quarter_pct": 24.24,
       "incentive_target": 306414.0,
-      "incentive_gap": -295017.0,
+      "incentive_gap": -294373.0,
       "incentive_ok": false,
       "active_clients": 1.0,
       "active_clients_yoy": 4.0,
       "hit_products": 1006.0,
-      "time_pct": 19.4,
+      "time_pct": 22.6,
       "incentive_quarter_target": 1063338.0,
       "hit_target": 2099.0,
       "hit_pct": 47.9
@@ -483,20 +483,20 @@
     {
       "name": "王钢",
       "role": "销售",
-      "month_val": 10151.75,
+      "month_val": 11844.17,
       "month_target": 330748.0,
-      "month_pct": 3.07,
-      "month_gap": -320596.0,
-      "quarter_val": 157053.65000000002,
+      "month_pct": 3.58,
+      "month_gap": -318904.0,
+      "quarter_val": 158746.07,
       "quarter_target": 1108076.0,
-      "quarter_pct": 14.17,
+      "quarter_pct": 14.33,
       "incentive_target": 330748.0,
-      "incentive_gap": -320596.0,
+      "incentive_gap": -318904.0,
       "incentive_ok": false,
       "active_clients": 0.0,
       "active_clients_yoy": 5.0,
       "hit_products": 1102.0,
-      "time_pct": 19.4,
+      "time_pct": 22.6,
       "incentive_quarter_target": 1108076.0,
       "hit_target": 2014.0,
       "hit_pct": 54.7
@@ -504,20 +504,20 @@
     {
       "name": "陈苑英",
       "role": "销售",
-      "month_val": 6214.3,
+      "month_val": 13882.3,
       "month_target": 907326.0,
-      "month_pct": 0.68,
-      "month_gap": -901112.0,
-      "quarter_val": 138727.11,
+      "month_pct": 1.53,
+      "month_gap": -893444.0,
+      "quarter_val": 146395.11000000002,
       "quarter_target": 907326.0,
-      "quarter_pct": 15.29,
+      "quarter_pct": 16.13,
       "incentive_target": 907326.0,
-      "incentive_gap": -901112.0,
+      "incentive_gap": -893444.0,
       "incentive_ok": false,
       "active_clients": 2.0,
       "active_clients_yoy": 13.0,
       "hit_products": 312.0,
-      "time_pct": 16.0,
+      "time_pct": 19.0,
       "incentive_quarter_target": 907326.0,
       "hit_target": null,
       "hit_pct": null
@@ -527,10 +527,10 @@
   "config_month_label": "2026-12",
   "config_quarter_label": "FY27Q3",
   "company": "深圳市鹏远企业服务有限公司",
-  "month_time_pct": 19.4,
-  "month_time_pct_platform": 16.0,
-  "quarter_time_pct": 72.8,
-  "quarter_time_note": "FY27Q3 第 67/92 天（截至 2026-12-06）",
+  "month_time_pct": 22.6,
+  "month_time_pct_platform": 19.0,
+  "quarter_time_pct": 73.9,
+  "quarter_time_note": "FY27Q3 第 68/92 天（截至 2026-12-07）",
   "trend": {
     "gmv": {
       "title": "信保月度趋势(万美元)",
@@ -549,9 +549,9 @@
         },
         {
           "label": "12月",
-          "val": 12099505.39,
+          "val": 13651732.91,
           "target": 87860533.84,
-          "pct": 13.8
+          "pct": 15.5
         }
       ]
     },
@@ -572,9 +572,9 @@
         },
         {
           "label": "12月",
-          "val": 2744537.99,
+          "val": 2899184.82,
           "target": 14595413.96,
-          "pct": 18.8
+          "pct": 19.9
         }
       ]
     }
@@ -1133,36 +1133,36 @@
     "complete": true
   },
   "incentive_quarter_targets": {
-    "程碧瑶": 2964296.0,
-    "何尧玲": 1940632.0,
-    "漆螯童": 14179323.0,
-    "王金国": 1059329.0,
-    "牛群": 1477314.0,
-    "李金城": 1619534.0,
-    "舒媛丹": 1481111.0,
-    "王钢": 1108076.0,
-    "张伟志": 3148707.0,
-    "郭龙耀": 1063338.0,
-    "陈建国": 23690088.0,
     "王子豪": 13632352.0,
-    "罗金填": 1589487.0,
     "蒋汶桃": 23341393.0,
-    "王凡": 27838831.0,
+    "李金城": 1619534.0,
+    "漆螯童": 14179323.0,
+    "舒媛丹": 1481111.0,
     "李彬": 56972217.0,
-    "陈苑英": 907326.0,
+    "王钢": 1108076.0,
+    "陈建国": 23690088.0,
+    "张伟志": 3148707.0,
     "夏锐": 11209584.0,
     "谢承杰": 5322662.0,
     "汤子豪": 15087256.0,
+    "罗金填": 1589487.0,
     "李怡萍": 3403196.0,
     "高国权": 4523966.0,
-    "邓晓东": 3608969.0
+    "陈苑英": 907326.0,
+    "邓晓东": 3608969.0,
+    "程碧瑶": 2964296.0,
+    "郭龙耀": 1063338.0,
+    "何尧玲": 1940632.0,
+    "王金国": 1059329.0,
+    "王凡": 27838831.0,
+    "牛群": 1477314.0
   },
   "yoy_up": [
     {
       "name": "深圳市视壮科技有限公司",
       "industry": "Consumer Electronics",
       "sales": "李彬",
-      "cur": 3784035.860000001,
+      "cur": 3784035.8600000003,
       "prev": 1273891.91,
       "diff": 2510143.95
     },
@@ -1170,9 +1170,9 @@
       "name": "深圳市润泽五金技术有限公司",
       "industry": "Fabrication Services",
       "sales": "夏锐",
-      "cur": 1782934.4400000006,
-      "prev": 1095942.1199999996,
-      "diff": 686992.32
+      "cur": 1784750.0399999996,
+      "prev": 1095942.1199999999,
+      "diff": 688807.92
     },
     {
       "name": "深圳市科睿储能有限公司",
@@ -1187,22 +1187,30 @@
       "industry": "Sports & Entertainment",
       "sales": "王凡",
       "cur": 2467682.78,
-      "prev": 1934806.51,
+      "prev": 1934806.5100000002,
       "diff": 532876.27
     },
     {
       "name": "深圳市福瑞诺科技有限公司",
       "industry": "Medical devices & Supplies",
       "sales": "李彬",
-      "cur": 2834371.970000001,
-      "prev": 2457460.8499999996,
-      "diff": 376911.12
+      "cur": 2834416.97,
+      "prev": 2457460.8499999987,
+      "diff": 376956.12
+    },
+    {
+      "name": "深圳市嘉易通电子有限公司",
+      "industry": "Vehicle Accessories, Electronics & Tools",
+      "sales": "蒋汶桃",
+      "cur": 1865293.2899999996,
+      "prev": 1514521.0700000005,
+      "diff": 350772.22
     },
     {
       "name": "深圳市好盈科技股份有限公司",
       "industry": "Consumer Electronics",
       "sales": "王子豪",
-      "cur": 599541.94,
+      "cur": 599541.9400000001,
       "prev": 265620.78,
       "diff": 333921.16
     },
@@ -1210,8 +1218,8 @@
       "name": "深圳市甲壳虫能源科技有限公司",
       "industry": "Lights & Lighting",
       "sales": "汤子豪",
-      "cur": 373678.04635016003,
-      "prev": 60294.85429916,
+      "cur": 373678.04635016,
+      "prev": 60294.854299160004,
       "diff": 313383.19
     },
     {
@@ -1219,22 +1227,22 @@
       "industry": "Home Appliances",
       "sales": "蒋汶桃",
       "cur": 378261.427,
-      "prev": 135936.51,
+      "prev": 135936.50999999998,
       "diff": 242324.92
     },
     {
       "name": "深圳市优瑞恩科技有限公司",
       "industry": "Medical devices & Supplies",
       "sales": "蒋汶桃",
-      "cur": 255925.73,
-      "prev": 64043.659999999996,
+      "cur": 255925.73000000004,
+      "prev": 64043.66000000002,
       "diff": 191882.07
     },
     {
       "name": "深圳市百杰科技有限公司",
       "industry": "Electronic Components, Accessories & Telecommunications",
       "sales": "漆螯童",
-      "cur": 194460.82000000004,
+      "cur": 194460.82,
       "prev": 11054.930000000002,
       "diff": 183405.89
     },
@@ -1242,16 +1250,16 @@
       "name": "深圳市文汇科技发展有限公司",
       "industry": "Electrical Equipment & Supplies",
       "sales": "蒋汶桃",
-      "cur": 352667.25999999983,
-      "prev": 171085.0499999998,
-      "diff": 181582.21
+      "cur": 352828.39999999997,
+      "prev": 171085.04999999993,
+      "diff": 181743.35
     },
     {
       "name": "深圳韦尔泰科科技有限公司",
       "industry": "Health Care",
       "sales": "漆螯童",
-      "cur": 548959.92,
-      "prev": 387057.64999999985,
+      "cur": 548959.9199999999,
+      "prev": 387057.6499999999,
       "diff": 161902.27
     },
     {
@@ -1259,16 +1267,16 @@
       "industry": "Packaging & Printing",
       "sales": "陈建国",
       "cur": 379333.09,
-      "prev": 225446.71,
+      "prev": 225446.71000000002,
       "diff": 153886.38
     },
     {
       "name": "深圳市金智远科技有限公司",
       "industry": "Sports & Entertainment",
       "sales": "王凡",
-      "cur": 144409.0,
+      "cur": 150836.0,
       "prev": null,
-      "diff": 144409.0
+      "diff": 150836.0
     },
     {
       "name": "广东玛格斯丁科技有限公司",
@@ -1282,41 +1290,33 @@
       "name": "深圳市科扬万灏科技有限公司",
       "industry": "Consumer Electronics",
       "sales": "王凡",
-      "cur": 134606.65,
+      "cur": 134718.65,
       "prev": null,
-      "diff": 134606.65
+      "diff": 134718.65
     },
     {
       "name": "深圳市立泰能源科技有限公司",
       "industry": "Renewable Energy",
       "sales": "蒋汶桃",
-      "cur": 2565394.78,
+      "cur": 2566732.78,
       "prev": 2455861.7600000002,
-      "diff": 109533.02
+      "diff": 110871.02
     },
     {
       "name": "雅典娜创新(深圳)科技有限公司",
       "industry": "Health Care",
       "sales": "李彬",
-      "cur": 758586.9800000001,
-      "prev": 649181.2300000002,
-      "diff": 109405.75
+      "cur": 758663.6400000002,
+      "prev": 649181.2300000001,
+      "diff": 109482.41
     },
     {
       "name": "深圳市创凯光科技有限公司",
       "industry": "Commercial Equipment & Machinery",
       "sales": "陈建国",
-      "cur": 288606.46,
+      "cur": 288606.45999999996,
       "prev": 182273.21,
       "diff": 106333.25
-    },
-    {
-      "name": "深圳邦盛通科技有限公司",
-      "industry": "Home Appliances",
-      "sales": "陈建国",
-      "cur": 313891.0,
-      "prev": 217156.5,
-      "diff": 96734.5
     }
   ],
   "yoy_down": [
@@ -1332,15 +1332,15 @@
       "name": "深圳市鑫锦泰贸易有限公司",
       "industry": "Consumer Electronics",
       "sales": "李彬",
-      "cur": 7840554.579999999,
+      "cur": 7840777.679999999,
       "prev": 11528212.17,
-      "diff": -3687657.59
+      "diff": -3687434.49
     },
     {
       "name": "东莞博格斯科技有限公司",
       "industry": "Pet Supplies",
       "sales": "陈建国",
-      "cur": 1201324.63,
+      "cur": 1201324.6300000001,
       "prev": 2900668.0099999993,
       "diff": -1699343.38
     },
@@ -1348,49 +1348,33 @@
       "name": "深圳牧人行智能制造有限公司",
       "industry": "Home Appliances",
       "sales": "蒋汶桃",
-      "cur": 1093000.6300000004,
-      "prev": 2522957.5399999996,
-      "diff": -1429956.91
+      "cur": 1212224.6300000004,
+      "prev": 2522957.540000001,
+      "diff": -1310732.91
     },
     {
       "name": "深圳市利仕特建材有限公司",
       "industry": "Construction & Real Estate",
       "sales": "李彬",
-      "cur": 443139.63,
-      "prev": 1478695.37,
+      "cur": 443139.62999999995,
+      "prev": 1478695.3699999999,
       "diff": -1035555.74
     },
     {
       "name": "深圳市迈斯奇科技有限公司",
       "industry": "Home Appliances",
       "sales": "蒋汶桃",
-      "cur": 917309.6417959995,
-      "prev": 1926156.8392560002,
-      "diff": -1008847.2
-    },
-    {
-      "name": "深圳彩虹源科技有限责任公司",
-      "industry": "Commercial Equipment & Machinery",
-      "sales": "陈建国",
-      "cur": 739938.9800000001,
-      "prev": 1709397.8699999996,
-      "diff": -969458.89
+      "cur": 917359.6417960003,
+      "prev": 1926156.8392559995,
+      "diff": -1008797.2
     },
     {
       "name": "深圳亿上光科技有限公司",
       "industry": "Beauty",
       "sales": "陈建国",
       "cur": 1878423.89,
-      "prev": 2813446.55,
+      "prev": 2813446.5500000003,
       "diff": -935022.66
-    },
-    {
-      "name": "深圳市充向未来科技有限公司",
-      "industry": "Consumer Electronics",
-      "sales": "李彬",
-      "cur": 502551.98000000004,
-      "prev": 1429857.24,
-      "diff": -927305.26
     },
     {
       "name": "深圳市科曼医疗设备有限公司",
@@ -1401,11 +1385,27 @@
       "diff": -925988.05
     },
     {
+      "name": "深圳彩虹源科技有限责任公司",
+      "industry": "Commercial Equipment & Machinery",
+      "sales": "陈建国",
+      "cur": 829143.98,
+      "prev": 1709397.8699999996,
+      "diff": -880253.89
+    },
+    {
+      "name": "深圳市充向未来科技有限公司",
+      "industry": "Consumer Electronics",
+      "sales": "李彬",
+      "cur": 563051.9800000001,
+      "prev": 1429857.2399999998,
+      "diff": -866805.26
+    },
+    {
       "name": "深圳市中和盛科技有限公司",
       "industry": "Fabrication Services",
       "sales": "夏锐",
-      "cur": 1260023.0399999996,
-      "prev": 2118173.13,
+      "cur": 1260023.04,
+      "prev": 2118173.1300000004,
       "diff": -858150.09
     },
     {
@@ -1420,16 +1420,16 @@
       "name": "深圳市金铂豪科技有限公司",
       "industry": "Rubber & Plastics",
       "sales": "漆螯童",
-      "cur": 234981.8,
-      "prev": 1078688.5099999998,
-      "diff": -843706.71
+      "cur": 238824.80000000002,
+      "prev": 1078688.51,
+      "diff": -839863.71
     },
     {
       "name": "深圳蓝丰电子有限公司",
       "industry": "Commercial Equipment & Machinery",
       "sales": "李彬",
       "cur": 1032211.3400000001,
-      "prev": 1870869.6600000001,
+      "prev": 1870869.66,
       "diff": -838658.32
     },
     {
@@ -1452,32 +1452,32 @@
       "name": "深圳市群索科技有限公司",
       "industry": "Consumer Electronics",
       "sales": "王凡",
-      "cur": 54764.590000000004,
-      "prev": 705658.47,
+      "cur": 54764.59000000002,
+      "prev": 705658.4700000001,
       "diff": -650893.88
     },
     {
       "name": "深圳市鸿泰门窗有限公司",
       "industry": "Construction & Real Estate",
       "sales": "陈建国",
-      "cur": 1356443.489999999,
-      "prev": 1996776.1500000013,
+      "cur": 1356443.49,
+      "prev": 1996776.1500000004,
       "diff": -640332.66
     },
     {
       "name": "深圳市天德普储能科技有限公司",
       "industry": "Renewable Energy",
       "sales": "李彬",
-      "cur": 1554534.23,
-      "prev": 2163989.8,
-      "diff": -609455.57
+      "cur": 1557294.23,
+      "prev": 2163989.8000000003,
+      "diff": -606695.57
     },
     {
       "name": "深圳市家乐士净水科技有限公司",
       "industry": "Home Appliances",
       "sales": "陈建国",
       "cur": 469891.3286498,
-      "prev": 1044292.8099999999,
+      "prev": 1044292.8099999996,
       "diff": -574401.48
     }
   ],
@@ -1724,38 +1724,38 @@
   "layers": [
     {
       "name": "已达3万",
-      "count": 641,
-      "pct": 31.2
+      "count": 645,
+      "pct": 31.4
     },
     {
       "name": "2-3万",
-      "count": 161,
-      "pct": 7.8
+      "count": 163,
+      "pct": 7.9
     },
     {
       "name": "1-2万",
-      "count": 244,
-      "pct": 11.9
+      "count": 242,
+      "pct": 11.8
     },
     {
       "name": "0-1万",
-      "count": 742,
-      "pct": 36.1
+      "count": 737,
+      "pct": 35.9
     },
     {
       "name": "未动销",
-      "count": 267,
-      "pct": 13.0
+      "count": 265,
+      "pct": 12.9
     }
   ],
   "layers_source": "策略中心·本季度GMV",
   "panel": {
-    "total": 2055.0,
-    "checked": 7126.0,
-    "full3w": 641,
-    "sprint": 161,
-    "inactive": 267,
-    "paid": 1788,
+    "total": 2052.0,
+    "checked": 7127.0,
+    "full3w": 645,
+    "sprint": 163,
+    "inactive": 265,
+    "paid": 1787,
     "sources": {
       "total": "策略中心",
       "checked": "全量客户盘点",
@@ -1765,7 +1765,7 @@
   "s9610": {
     "title": "9610 打标订单",
     "note": "9610 打标订单（来源：一拍档物流服务商后台订单列表；按线路汇总 · 全部历史）",
-    "update": "2026-12-06",
+    "update": "2026-12-07",
     "group_label": "线路",
     "detail_kind": "order",
     "totals": {
@@ -5820,10 +5820,10 @@
   },
   "awb": {
     "title": "AWB 季度奖励与业绩榜",
-    "note": "源：桌面「AWB盘点.xlsx」· 季度奖励（季度激励）+ 个人业绩（按月工作表） · 表更新 2026-11-28 21:28 · 业绩表 11月个人业绩榜",
-    "update": "2026-12-06",
+    "note": "源：桌面「AWB盘点.xlsx」· 季度奖励（季度激励）+ 个人业绩（按月工作表） · 表更新 2026-12-06 13:40 · 业绩表 12月个人业绩榜",
+    "update": "2026-12-07",
     "source": "AWB盘点.xlsx",
-    "source_mtime": "2026-11-28 21:28",
+    "source_mtime": "2026-12-06 13:40",
     "awards": [
       {
         "label": "季度首单",
@@ -5861,208 +5861,140 @@
       "awards_done": 3
     },
     "perf": {
-      "sheet": "11月个人业绩榜",
-      "month": 11,
-      "note": "未找到 12 月个人业绩榜，暂显示 11月个人业绩榜",
-      "rows": [
-        {
-          "name": "夏锐",
-          "total": 20000.0,
-          "off_roster": false,
-          "rank": 1
-        },
-        {
-          "name": "漆螯童",
-          "total": 20000.0,
-          "off_roster": false,
-          "rank": 1
-        },
-        {
-          "name": "王子豪",
-          "total": 4000.0,
-          "off_roster": false,
-          "rank": 3
-        },
-        {
-          "name": "张伟志",
-          "total": 2000.0,
-          "off_roster": false,
-          "rank": 4
-        },
-        {
-          "name": "李彬",
-          "total": 2000.0,
-          "off_roster": false,
-          "rank": 4
-        },
-        {
-          "name": "李怡萍",
-          "total": 2000.0,
-          "off_roster": false,
-          "rank": 4
-        },
-        {
-          "name": "李金城",
-          "total": 2000.0,
-          "off_roster": false,
-          "rank": 4
-        },
-        {
-          "name": "谢承杰",
-          "total": 2000.0,
-          "off_roster": false,
-          "rank": 4
-        },
-        {
-          "name": "高国权",
-          "total": 2000.0,
-          "off_roster": false,
-          "rank": 4
-        }
-      ],
-      "count": 9,
-      "total": 56000.0,
+      "sheet": "12月个人业绩榜",
+      "month": 12,
+      "note": "",
+      "rows": [],
+      "count": 0,
+      "total": 0,
       "roster": 21,
-      "no_perf": [
-        "何尧玲",
-        "汤子豪",
-        "牛群",
-        "王凡",
-        "王金国",
-        "王钢",
-        "程碧瑶",
-        "舒媛丹",
-        "蒋汶桃",
-        "邓晓东",
-        "郭龙耀",
-        "陈建国"
-      ],
-      "no_perf_count": 12
+      "no_perf": [],
+      "no_perf_count": 0
     }
   },
   "month_no": "12",
   "source_note": "阿里一拍档·数据参谋，浏览器只读采集",
   "active_quarter": "20264",
   "daily_add": {
-    "title": "每日新增（对比 2026-12-05 快照）",
-    "label": "对比 2026-12-05 快照",
-    "xb_recv": 927985.63,
-    "active_3w": 2.0,
-    "customers": 0.0
+    "title": "每日新增（对比 2026-12-06 快照）",
+    "label": "对比 2026-12-06 快照",
+    "xb_recv": 2161902.28,
+    "active_3w": 1.0,
+    "customers": -3.0
   },
   "persons_daily_add": {
     "李彬": {
-      "xb_recv": 627338.14,
+      "xb_recv": 231559.44,
       "active_3w": 0.0,
       "no_base": false
     },
     "陈建国": {
-      "xb_recv": 211612.61,
+      "xb_recv": 175545.15,
+      "active_3w": 0.0,
+      "no_base": false
+    },
+    "蒋汶桃": {
+      "xb_recv": 618140.25,
       "active_3w": 0.0,
       "no_base": false
     },
     "王凡": {
-      "xb_recv": 287659.33,
-      "active_3w": 1.0,
-      "no_base": false
-    },
-    "蒋汶桃": {
-      "xb_recv": 286221.44,
+      "xb_recv": 22334.22,
       "active_3w": 0.0,
       "no_base": false
     },
     "汤子豪": {
-      "xb_recv": 529490.72,
+      "xb_recv": 10782.69,
       "active_3w": 0.0,
       "no_base": false
     },
     "王子豪": {
-      "xb_recv": 139149.36,
-      "active_3w": 0.0,
+      "xb_recv": 66158.1,
+      "active_3w": 1.0,
       "no_base": false
     },
     "夏锐": {
-      "xb_recv": 81665.03,
+      "xb_recv": 85091.9,
       "active_3w": 0.0,
       "no_base": false
     },
     "漆螯童": {
-      "xb_recv": 79757.17,
+      "xb_recv": 191555.03,
       "active_3w": 0.0,
       "no_base": false
     },
     "谢承杰": {
-      "xb_recv": 67036.52,
+      "xb_recv": 6662.75,
       "active_3w": 0.0,
       "no_base": false
     },
     "高国权": {
-      "xb_recv": 42821.09,
-      "active_3w": 1.0,
+      "xb_recv": 20344.1,
+      "active_3w": 0.0,
       "no_base": false
     },
     "李怡萍": {
-      "xb_recv": 46619.64,
+      "xb_recv": 26950.67,
       "active_3w": 0.0,
       "no_base": false
     },
     "邓晓东": {
-      "xb_recv": 40101.54,
+      "xb_recv": 22289.46,
       "active_3w": 0.0,
       "no_base": false
     },
     "张伟志": {
-      "xb_recv": 30087.01,
+      "xb_recv": 4979.39,
       "active_3w": 0.0,
       "no_base": false
     },
     "李金城": {
-      "xb_recv": 35832.87,
+      "xb_recv": 15637.21,
       "active_3w": 0.0,
       "no_base": false
     },
     "何尧玲": {
-      "xb_recv": 40206.1,
+      "xb_recv": 21564.22,
       "active_3w": 0.0,
       "no_base": false
     },
     "程碧瑶": {
-      "xb_recv": 11473.3,
+      "xb_recv": 6424.54,
       "active_3w": 0.0,
       "no_base": false
     },
     "王金国": {
-      "xb_recv": 22577.4,
+      "xb_recv": 9662.79,
       "active_3w": 0.0,
       "no_base": false
     },
     "舒媛丹": {
-      "xb_recv": 8497.52,
+      "xb_recv": 3928.55,
       "active_3w": 0.0,
       "no_base": false
     },
     "罗金填": {
-      "xb_recv": 6326.13,
+      "xb_recv": 2459.71,
       "active_3w": 0.0,
       "no_base": false
     },
     "牛群": {
-      "xb_recv": 2969.0,
+      "xb_recv": 5131.88,
       "active_3w": 0.0,
       "no_base": false
     },
     "郭龙耀": {
-      "xb_recv": 2337.99,
+      "xb_recv": 644.44,
       "active_3w": 0.0,
       "no_base": false
     },
     "王钢": {
-      "xb_recv": 2956.77,
+      "xb_recv": 1692.42,
       "active_3w": 0.0,
       "no_base": false
     },
     "陈苑英": {
-      "xb_recv": 4485.25,
+      "xb_recv": 7668.0,
       "active_3w": 0.0,
       "no_base": false
     }
