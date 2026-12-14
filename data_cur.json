@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "quarter": "FY27Q3",
-  "update_time": "2026-12-14 11:52",
+  "update_time": "2026-12-14 16:50",
   "source_file": "数据罗盘（拍档系统）",
   "kpi": {
     "month_val": 29709817.83,
@@ -601,7 +601,7 @@
       "day_add": -2.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -58.0
     },
     {
       "name": "罗金填",
@@ -621,7 +621,7 @@
       "day_add": 2.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -28.0
     },
     {
       "name": "郭龙耀",
@@ -648,7 +648,7 @@
       "raw_pct_p4p": 24.664107485604607,
       "raw_ch_add": 583.0,
       "raw_day_add": -1.0,
-      "raw_week_add": null,
+      "raw_week_add": 9.0,
       "no_stats": true
     },
     {
@@ -676,7 +676,7 @@
       "raw_pct_p4p": 14.114429953723182,
       "raw_ch_add": 806.0,
       "raw_day_add": -27.0,
-      "raw_week_add": null,
+      "raw_week_add": 54.0,
       "no_stats": true
     },
     {
@@ -704,7 +704,7 @@
       "raw_pct_p4p": 26.42884541618719,
       "raw_ch_add": 1613.0,
       "raw_day_add": -24.0,
-      "raw_week_add": null,
+      "raw_week_add": -50.0,
       "no_stats": true
     },
     {
@@ -732,7 +732,7 @@
       "raw_pct_p4p": 29.18379330593071,
       "raw_ch_add": 425.0,
       "raw_day_add": -15.0,
-      "raw_week_add": null,
+      "raw_week_add": 270.0,
       "no_stats": true
     },
     {
@@ -753,7 +753,7 @@
       "day_add": -2.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -118.0
     },
     {
       "name": "王金国",
@@ -773,7 +773,7 @@
       "day_add": -15.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -46.0
     },
     {
       "name": "程碧瑶",
@@ -793,7 +793,7 @@
       "day_add": -8.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -49.0
     },
     {
       "name": "何尧玲",
@@ -813,7 +813,7 @@
       "day_add": -9.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": 420.0
     },
     {
       "name": "李彬",
@@ -833,7 +833,7 @@
       "day_add": -20.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -133.0
     },
     {
       "name": "邓晓东",
@@ -853,7 +853,7 @@
       "day_add": -47.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -107.0
     },
     {
       "name": "李怡萍",
@@ -873,7 +873,7 @@
       "day_add": -14.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -36.0
     },
     {
       "name": "高国权",
@@ -893,7 +893,7 @@
       "day_add": -4.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -133.0
     },
     {
       "name": "汤子豪",
@@ -913,7 +913,7 @@
       "day_add": -13.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -53.0
     },
     {
       "name": "谢承杰",
@@ -933,7 +933,7 @@
       "day_add": 15.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -85.0
     },
     {
       "name": "夏锐",
@@ -953,7 +953,7 @@
       "day_add": -65.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": 55.0
     },
     {
       "name": "漆螯童",
@@ -973,7 +973,7 @@
       "day_add": -51.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -197.0
     },
     {
       "name": "王子豪",
@@ -993,7 +993,7 @@
       "day_add": -64.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": 79.0
     },
     {
       "name": "王凡",
@@ -1013,7 +1013,7 @@
       "day_add": -73.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -420.0
     },
     {
       "name": "陈建国",
@@ -1033,7 +1033,7 @@
       "day_add": -68.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -267.0
     },
     {
       "name": "蒋汶桃",
@@ -1053,7 +1053,7 @@
       "day_add": -35.0,
       "week_data_ds": "2026-12-11",
       "week_base_ds": "2026-12-06",
-      "week_add": null
+      "week_add": -289.0
     }
   ],
   "youpin_company": {
