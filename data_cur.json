@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "quarter": "FY27Q3",
-  "update_time": "2026-12-30 16:07",
+  "update_time": "2026-12-30 16:40",
   "source_file": "数据罗盘（拍档系统）",
   "kpi": {
     "month_val": 77781121.29,
@@ -481,6 +481,26 @@
       "hit_pct": 49.5
     },
     {
+      "name": "吴镇城",
+      "role": "销售",
+      "month_val": 65215.00000000001,
+      "month_target": null,
+      "month_pct": null,
+      "month_gap": 65215.0,
+      "quarter_val": 225967.51999999996,
+      "quarter_target": null,
+      "quarter_pct": null,
+      "incentive_target": null,
+      "incentive_gap": 65215.0,
+      "incentive_ok": false,
+      "active_clients": 1.0,
+      "active_clients_yoy": 2.0,
+      "hit_products": 578.0,
+      "time_pct": 96.8,
+      "hit_target": null,
+      "hit_pct": null
+    },
+    {
       "name": "陈苑英",
       "role": "销售",
       "month_val": 63858.82,
@@ -516,19 +536,19 @@
       "points": [
         {
           "label": "10月",
-          "val": 66275912.57,
+          "val": 66371595.2,
           "target": 69408281.47,
-          "pct": 95.5
+          "pct": 95.6
         },
         {
           "label": "11月",
-          "val": 68843582.08,
+          "val": 68908651.97,
           "target": 73671975.7,
-          "pct": 93.4
+          "pct": 93.5
         },
         {
           "label": "12月",
-          "val": 74834010.55,
+          "val": 74899225.55,
           "target": 87860533.84,
           "pct": 85.2
         }
@@ -622,6 +642,26 @@
       "week_data_ds": "2026-12-25",
       "week_base_ds": "2026-12-20",
       "week_add": 18.0
+    },
+    {
+      "name": "吴镇城",
+      "value": 578.0,
+      "base_ds": "2026-11-08",
+      "group_start": "2026-11-08",
+      "late_join": false,
+      "target": null,
+      "pct": null,
+      "pct_p4p": 14.359861591695502,
+      "ch_base": null,
+      "ch_since_base": null,
+      "ch_pre": null,
+      "ch_add": null,
+      "data_ds": "2026-12-28",
+      "day_base_ds": "2026-12-27",
+      "day_add": 18.0,
+      "week_data_ds": "2026-12-25",
+      "week_base_ds": "2026-12-20",
+      "week_add": null
     },
     {
       "name": "郭龙耀",
@@ -5148,7 +5188,7 @@
         "days": 1,
         "last": "2026-12-29 14:50:52",
         "visit_pct": 100.0,
-        "in_roster": false
+        "in_roster": true
       }
     ],
     "detail": [
@@ -11118,13 +11158,12 @@
       "with_visit": 557,
       "visit_pct": 84.14,
       "days": 24,
-      "roster": 22,
+      "roster": 23,
       "idle": 1,
       "idle_names": [
         "陈苑英"
       ],
       "off_roster": [
-        "吴镇城",
         "库亚涛",
         "彭方方",
         "李理",
@@ -11184,7 +11223,7 @@
       "rows": [],
       "count": 0,
       "total": 0,
-      "roster": 20,
+      "roster": 21,
       "no_perf": [],
       "no_perf_count": 0
     }
@@ -11304,6 +11343,11 @@
       "xb_recv": 4142.86,
       "active_3w": 0.0,
       "no_base": false
+    },
+    "吴镇城": {
+      "xb_recv": null,
+      "active_3w": null,
+      "no_base": true
     },
     "陈苑英": {
       "xb_recv": 7512.3,
